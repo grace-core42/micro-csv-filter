@@ -1,0 +1,11 @@
+# grace-core42 local ignores (84d9a0)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
